@@ -36,41 +36,6 @@ The project includes a desktop application with a graphical interface and a comm
 - tkinter (graphical interface)
 - Joblib (saving trained models)
 
-## Installation
-
-```bash
-git clone https://github.com/<your-username>/<your-repository>.git
-cd <your-repository>
-pip install -r requirements.txt
-```
-
-## Usage
-
-### Desktop application
-
-```bash
-python cell_analyzer_app.py
-```
-
-You can also open the file in Spyder and press Run. In the window:
-
-1. Click **Open data file** and select a CSV or Excel file.
-2. Choose the **class column** (healthy / cancer) and the **positive class** (the cancer class, used for precision and recall).
-3. Select the **feature columns**.
-4. Adjust the settings (test size, cross-validation folds, tuning mode, models, outlier clipping).
-5. Click **Run analysis** and browse the results in the tabs.
-6. Click **Export results** to save everything to a folder.
-
-If the window closes the Spyder kernel, run the script from a terminal or choose *Execute in an external system terminal* under `Run > Configuration per file`.
-
-### Command line
-
-```bash
-python cell_classifier.py --data data.csv --label-col label
-```
-
-Useful options: `--features`, `--sheet`, `--test-size`, `--cv`, `--clip-outliers`, `--skip-eda`, `--outdir`.
-
 ## Input Data Format
 
 A CSV or Excel table with one row per cell (or sample):
@@ -131,8 +96,5 @@ The export function creates a folder containing:
 
 ## Author
 
-<your name> - <university / department> - thesis project
+Niloofar Taheri
 
-## License
-
-<choose a license, for example MIT>
