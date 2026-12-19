@@ -50,40 +50,6 @@ The following metrics are relevant to evaluating classification performance:
 - Confusion Matrix
 - ROC-AUC
 
-## Repository Structure
-
-```text
-classification-of-Breast-Cancer/
-│
-├── README.md
-├── requirements.txt
-├── data/
-├── notebooks/
-├── src/
-└── results/
-```
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/NiloofarTaheri98/classification-of-Breast-Cancer.git
-```
-
-Install the required dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-## Reproducibility
-
-The project is intended to provide a reproducible workflow for data analysis and machine learning experimentation.
-
-## Disclaimer
-
-This project is intended for educational and research purposes only. It is not designed or validated for clinical diagnosis or medical decision-making.
 
 ## Author
 
