@@ -1,7 +1,6 @@
 # Breast Cancer Classification Using Machine Learning
 
-\<p align="center">   \<strong>Machine Learning | Python | Classification | Data Analysis\</strong> \</p>
-
+**Machine Learning | Python | Classification | Data Analysis**
 ## Overview
 
 This repository presents a Python-based machine learning project focused on breast cancer classification.
