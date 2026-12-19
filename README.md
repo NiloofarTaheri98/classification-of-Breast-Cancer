@@ -1,4 +1,4 @@
-# Cell Analyzer: Classification of Healthy vs Cancer Cells from Fluorescence Data
+# Cell Analyzer: Classification of NOrmal vs Cancer Cells from Fluorescence Data
 
 Machine Learning | Python | Classification | Data Analysis
 
